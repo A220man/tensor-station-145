@@ -1,0 +1,16 @@
+# Changelog
+
+## [0.1.0] - 2026-12-05
+### Added
+- Indian NSE market support (.NS suffix) following issue #2591
+- Indian BSE market support (.BO suffix)
+- Market symbol recognition: `is_indian_symbol()`, `strip_indian_suffix()`, `get_exchange_code()`, `get_market_from_symbol()`
+- Index mappings: `^NSEI` → NIFTY 50, `^BSESN` → SENSEX
+- Trading calendar configuration: `in` market with XBOM / Asia/Kolkata (09:15–15:30 IST)
+- Prompt semantics for Indian market equity handling
+- Tests: `tests/test_yfinance_indian_indices.py` with 17 tests following JP/KR pattern
+
+## [0.0.1] - 2026-12-05
+### Added
+- Repository initialization with base structure
+- Directory layout: `src/services/`, `src/core/`, `tests/`, `docs/`
